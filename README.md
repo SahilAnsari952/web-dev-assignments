@@ -4,6 +4,21 @@ Code and screenshot PDFs for my web development course assignments (HTML, CSS, J
 
 Each assignment folder has its code and the screenshot PDF that was submitted (`AssignmentN-Screenshots.pdf`).
 
+## Screenshots
+
+GitHub's built-in PDF viewer often fails to show these PDFs, so every page is also saved as an image. Open an assignment's folder to see all its pages, or download the PDF:
+
+| Assignment | View pages | PDF |
+|---|---|---|
+| 2 | [View](Assignment-2-Netflix/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-2-Netflix/Assignment2-Screenshots.pdf) |
+| 3 | [View](Assignment-3-HTML-CSS/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-3-HTML-CSS/Assignment3-Screenshots.pdf) |
+| 4 | [View](Assignment-4-JavaScript/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-4-JavaScript/Assignment4-Screenshots.pdf) |
+| 5 | [View](Assignment-5-JavaScript-HTML5/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-5-JavaScript-HTML5/Assignment5-Screenshots.pdf) |
+| 6 | [View](Assignment-6-Promises-Async-Fetch/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-6-Promises-Async-Fetch/Assignment6-Screenshots.pdf) |
+| 7 | [View](Assignment-7-ShopEase-Map-Filter-Reduce/README.md) | [Download](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-7-ShopEase-Map-Filter-Reduce/Assignment7-Screenshots.pdf) |
+
+## Assignments
+
 | # | Folder | Topics | What's inside |
 |---|--------|--------|---------------|
 | 2 | [Assignment-2-Netflix](Assignment-2-Netflix) | HTML, CSS, Flexbox, `<details>` FAQ | Netflix-style landing page |
