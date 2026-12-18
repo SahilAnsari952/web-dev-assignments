@@ -1,6 +1,6 @@
 # Assignment 6 - Promises, Async/Await & Fetch API
 
-**PDF:** [Download Assignment6-Screenshots.pdf](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-6-Promises-Async-Fetch/Assignment6-Screenshots.pdf)
+**PDF:** [Open Assignment6-Screenshots.pdf](https://sahilansari952.github.io/web-dev-assignments/Assignment-6-Promises-Async-Fetch/Assignment6-Screenshots.pdf)
 
 Every page of the PDF is shown below as an image.
 

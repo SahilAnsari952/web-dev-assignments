@@ -1,6 +1,6 @@
 # Assignment 5 - JavaScript & HTML5
 
-**PDF:** [Download Assignment5-Screenshots.pdf](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-5-JavaScript-HTML5/Assignment5-Screenshots.pdf)
+**PDF:** [Open Assignment5-Screenshots.pdf](https://sahilansari952.github.io/web-dev-assignments/Assignment-5-JavaScript-HTML5/Assignment5-Screenshots.pdf)
 
 Every page of the PDF is shown below as an image.
 

@@ -1,6 +1,6 @@
 # Assignment 2 - Netflix Landing Page
 
-**PDF:** [Download Assignment2-Screenshots.pdf](https://github.com/SahilAnsari952/web-dev-assignments/raw/main/Assignment-2-Netflix/Assignment2-Screenshots.pdf)
+**PDF:** [Open Assignment2-Screenshots.pdf](https://sahilansari952.github.io/web-dev-assignments/Assignment-2-Netflix/Assignment2-Screenshots.pdf)
 
 Every page of the PDF is shown below as an image.
 
