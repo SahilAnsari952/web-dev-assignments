@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechFest 2027 – Annual Technical and Cultural Festival registration page">
+    <title>TechFest 2027 – College Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TechFest 2027</h1>
+        <p>Annual Technical &amp; Cultural Festival – Department of Engineering</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <main>
+            <section id="home">
+                <article>
+                    <h2>Event Information</h2>
+                    <h3>Event Name: TechFest 2027</h3>
+                    <p><strong>Description:</strong> TechFest is our college's biggest annual festival, bringing together
+                        students from colleges across the state. It features coding contests, robotics challenges, a
+                        hackathon, paper presentations, workshops and cultural performances.</p>
+                </article>
+            </section>
+
+            <section id="events">
+                <h3>Event Schedule</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Event</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>15 Jan 2027</td><td>10:00 AM</td><td>Opening Ceremony</td></tr>
+                        <tr><td>15 Jan 2027</td><td>11:30 AM</td><td>Coding Contest</td></tr>
+                        <tr><td>16 Jan 2027</td><td>09:00 AM</td><td>24-Hour Hackathon</td></tr>
+                        <tr><td>16 Jan 2027</td><td>02:00 PM</td><td>Robotics Challenge</td></tr>
+                        <tr><td>17 Jan 2027</td><td>11:00 AM</td><td>Paper Presentation</td></tr>
+                        <tr><td>17 Jan 2027</td><td>06:00 PM</td><td>Cultural Night &amp; Prize Distribution</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Venue Details</h3>
+                <address>
+                    <p><strong>Venue:</strong> Main Auditorium, College Campus</p>
+                    <p><strong>Address:</strong> Powai, Mumbai, Maharashtra – 400076</p>
+                    <p><strong>Timings:</strong> 9:00 AM to 9:00 PM (all three days)</p>
+                </address>
+            </section>
+
+            <section id="gallery">
+                <h2>Gallery &amp; Media</h2>
+
+                <figure>
+                    <figcaption>Event Image</figcaption>
+                    <img src="images/techfest.jpg" alt="Students at last year's TechFest" width="600">
+                    <figcaption class="caption">Highlights from last year's TechFest</figcaption>
+                </figure>
+
+                <h4>Promotional Video</h4>
+                <video controls width="600" poster="images/techfest.jpg">
+                    <source src="media/promo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <h4>Welcome Audio Message</h4>
+                <audio controls>
+                    <source src="media/welcome.mp3" type="audio/mpeg">
+                    Your browser does not support the audio tag.
+                </audio>
+
+                <h4>Event Location</h4>
+                <iframe title="Event location map"
+                    src="https://maps.google.com/maps?q=Powai,Mumbai&amp;output=embed"
+                    width="600" height="300" style="border:0;" loading="lazy" allowfullscreen></iframe>
+            </section>
+
+            <section id="register">
+                <h2>Registration Form</h2>
+                <form action="#" method="post">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required minlength="3">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+                    <label for="college">College Name</label>
+                    <input type="text" id="college" name="college" placeholder="Enter your college name" required>
+
+                    <label for="department">Department</label>
+                    <input type="text" id="department" name="department" placeholder="e.g. Computer Engineering" required>
+
+                    <label for="event">Select Event</label>
+                    <select id="event" name="event" required>
+                        <option value="">-- Choose an event --</option>
+                        <option>Coding Contest</option>
+                        <option>24-Hour Hackathon</option>
+                        <option>Robotics Challenge</option>
+                        <option>Paper Presentation</option>
+                        <option>Cultural Night</option>
+                    </select>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <label><input type="radio" name="gender" value="male" required> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Interests</legend>
+                        <label><input type="checkbox" name="interests" value="coding"> Coding</label>
+                        <label><input type="checkbox" name="interests" value="robotics"> Robotics</label>
+                        <label><input type="checkbox" name="interests" value="design"> Design</label>
+                        <label><input type="checkbox" name="interests" value="music"> Music</label>
+                        <label><input type="checkbox" name="interests" value="dance"> Dance</label>
+                    </fieldset>
+
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" required>
+
+                    <label for="studentId">Upload Student ID</label>
+                    <input type="file" id="studentId" name="studentId" accept=".jpg,.jpeg,.png,.pdf" required>
+
+                    <label for="comments">Comments</label>
+                    <textarea id="comments" name="comments" rows="4" maxlength="300"
+                        placeholder="Any questions or comments (max 300 characters)"></textarea>
+
+                    <div class="buttons">
+                        <button type="submit">Register Now</button>
+                        <button type="reset" class="reset">Reset</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <aside>
+            <h3>Quick Info</h3>
+            <p><strong>Registration Fee:</strong> ₹200 per event</p>
+            <p><strong>Last Date:</strong> 10 January 2027</p>
+            <p><strong>Prizes worth:</strong> ₹1,00,000</p>
+            <h4>Important Notes</h4>
+            <ul>
+                <li>Carry your college ID card.</li>
+                <li>Team events allow up to 4 members.</li>
+                <li>Certificates for all participants.</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:techfest@college.edu">techfest@college.edu</a> | Phone: +91 98765 43210</p>
+        <p>&copy; 2026 TechFest Committee. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase – E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">🛍️ ShopEase</div>
+        <button class="cart-btn" id="cartBtn">
+            Cart <span class="cart-count" id="cartCount">0</span> <span id="cartTotalHeader">$0.00</span>
+        </button>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <input type="text" id="search" placeholder="Search products by name...">
+            <select id="sort">
+                <option value="featured">Sort by: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+            </select>
+        </div>
+
+        <div class="categories" id="categories">
+            <button class="cat-btn active" data-category="all">All</button>
+        </div>
+
+        <p class="showing" id="showing"></p>
+
+        <div class="status hidden" id="status"></div>
+
+        <div class="grid" id="productGrid"></div>
+
+        <div class="load-more-wrap">
+            <button class="load-more hidden" id="loadMore">Load More</button>
+        </div>
+    </main>
+
+    <!-- Cart drawer -->
+    <div class="overlay hidden" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="drawer-footer">
+            <div class="summary">
+                <span>Items: <strong id="drawerCount">0</strong></span>
+                <span>Total: <strong id="drawerTotal">$0.00</strong></span>
+            </div>
+            <button class="clear-btn" id="clearCart">Clear Cart</button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <footer class="footer">
+        © 2026 ShopEase. Product data from <a href="https://fakestoreapi.com" target="_blank" rel="noopener">Fake Store API</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

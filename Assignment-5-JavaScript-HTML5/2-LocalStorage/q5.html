@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5. Save and Retrieve City Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Q5. Save and Retrieve City Name</h1>
+        <label for="city">City Name</label>
+        <input type="text" id="city" placeholder="Enter a city name">
+        <button onclick="saveCity()">Save City</button>
+        <button class="alt" onclick="displayCity()">Display City</button>
+        <p class="msg" id="message"></p>
+        <h2 id="output"></h2>
+        <a class="back" href="index.html">&larr; Back to all questions</a>
+    </div>
+
+    <script>
+        function saveCity() {
+            const input = document.getElementById("city");
+            const message = document.getElementById("message");
+            const city = input.value.trim();
+
+            if (city === "") {
+                message.textContent = "Please enter a city name.";
+                message.className = "msg error";
+                return;
+            }
+
+            localStorage.setItem("city", city);
+            message.textContent = "City saved successfully!";
+            message.className = "msg success";
+            input.value = "";
+        }
+
+        function displayCity() {
+            const city = localStorage.getItem("city");
+            document.getElementById("output").textContent =
+                city ? "City: " + city : "No city saved yet.";
+        }
+    </script>
+</body>
+</html>

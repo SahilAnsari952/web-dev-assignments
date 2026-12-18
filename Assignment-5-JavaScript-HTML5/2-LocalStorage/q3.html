@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3. Save and Display Email</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Q3. Save and Display Email</h1>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <button onclick="saveEmail()">Save</button>
+        <p class="msg" id="message"></p>
+        <p id="storedEmail"></p>
+        <a class="back" href="index.html">&larr; Back to all questions</a>
+    </div>
+
+    <script>
+        // Show the stored email when the page loads (it stays after a refresh)
+        function showStoredEmail() {
+            const email = localStorage.getItem("email");
+            document.getElementById("storedEmail").textContent =
+                email ? "Stored Email: " + email : "No email stored yet.";
+        }
+
+        function saveEmail() {
+            const input = document.getElementById("email");
+            const message = document.getElementById("message");
+            const email = input.value.trim();
+            const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!pattern.test(email)) {
+                message.textContent = "Please enter a valid email address.";
+                message.className = "msg error";
+                return;
+            }
+
+            localStorage.setItem("email", email);
+            message.textContent = "Email saved successfully!";
+            message.className = "msg success";
+            input.value = "";
+            showStoredEmail();
+        }
+
+        showStoredEmail();
+    </script>
+</body>
+</html>

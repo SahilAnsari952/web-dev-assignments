@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ===== Desktop (default) =====
+   Row 1: logo | links
+   Row 2: region | legal            */
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "logo   links"
+    "region legal";
+  color: #fff;
+}
+
+.logo   { grid-area: logo; }
+.links  { grid-area: links; }
+.region { grid-area: region; }
+.legal  { grid-area: legal; }
+
+.logo {
+  background-color: #00007a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.logo-box {
+  width: 230px;
+  height: 230px;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-box img {
+  width: 75%;
+}
+
+.logo-box span {
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 56px;
+  line-height: 1;
+  background: linear-gradient(to bottom, #ffb000, #ff3d00);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.links {
+  background-color: #2f40b0;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 20px;
+  padding: 40px;
+}
+
+.col summary {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.col summary::-webkit-details-marker {
+  display: none;
+}
+
+.col a {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.region,
+.legal {
+  background-color: #222;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 20px;
+  font-weight: bold;
+}
+
+.region img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.legal {
+  justify-content: flex-end;
+  gap: 18px;
+  font-weight: normal;
+}
+
+.legal a {
+  text-decoration: underline;
+}
+
+.legal span,
+.legal a,
+.region span {
+  white-space: nowrap;
+}
+
+/* ===== Tablet =====
+   links on top, logo below, legal bar at bottom (region hidden) */
+@media (max-width: 992px) {
+  .footer {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "links"
+      "logo"
+      "legal";
+  }
+
+  .region {
+    display: none;
+  }
+
+  .logo {
+    padding: 15px;
+  }
+
+  .logo-box {
+    width: 120px;
+    height: 120px;
+  }
+
+  .logo-box span {
+    font-size: 28px;
+  }
+
+  .legal {
+    justify-content: center;
+    font-size: 13px;
+  }
+}
+
+/* ===== Mobile =====
+   legal bar on top, accordion links, logo at the bottom */
+@media (max-width: 600px) {
+  .footer {
+    grid-template-areas:
+      "legal"
+      "links"
+      "logo";
+  }
+
+  .legal {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 11px;
+    padding: 15px 10px;
+  }
+
+  .links {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 10px 15px;
+  }
+
+  .col summary {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: 0;
+    padding: 14px 0;
+  }
+
+  /* arrow that flips when the section is open */
+  .col summary::after {
+    content: "\2304";
+  }
+
+  .col[open] summary::after {
+    content: "\2303";
+  }
+
+  .col a {
+    font-size: 14px;
+    margin: 0 0 14px;
+  }
+}

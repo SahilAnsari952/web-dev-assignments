@@ -1,0 +1,9 @@
+{
+  "students": [
+    { "id": "1", "name": "Rahul Sharma", "email": "rahul@gmail.com", "course": "JavaScript", "age": 20 },
+    { "id": "2", "name": "Priya Patel", "email": "priya@gmail.com", "course": "Python", "age": 21 },
+    { "id": "3", "name": "Amit Verma", "email": "amit@gmail.com", "course": "Java", "age": 19 },
+    { "id": "4", "name": "Sneha Iyer", "email": "sneha@gmail.com", "course": "JavaScript", "age": 22 },
+    { "id": "5", "name": "Rohan Mehta", "email": "rohan@gmail.com", "course": "Python", "age": 23 }
+  ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4. Remove Stored Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Q4. Remove Stored Data</h1>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter a username">
+        <button class="alt" onclick="saveUsername()">Save Username</button>
+        <button class="danger" onclick="removeUsername()">Remove</button>
+        <p id="storedUsername"></p>
+        <p class="msg" id="message"></p>
+        <a class="back" href="index.html">&larr; Back to all questions</a>
+    </div>
+
+    <script>
+        function showUsername() {
+            const username = localStorage.getItem("username");
+            document.getElementById("storedUsername").textContent =
+                username ? "Stored Username: " + username : "No username stored.";
+        }
+
+        function saveUsername() {
+            const input = document.getElementById("username");
+            const message = document.getElementById("message");
+            const username = input.value.trim();
+
+            if (username === "") {
+                message.textContent = "Please enter a username.";
+                message.className = "msg error";
+                return;
+            }
+
+            localStorage.setItem("username", username);
+            message.textContent = "Username saved successfully!";
+            message.className = "msg success";
+            input.value = "";
+            showUsername();
+        }
+
+        function removeUsername() {
+            localStorage.removeItem("username");
+            const message = document.getElementById("message");
+            message.textContent = "Username removed successfully.";
+            message.className = "msg success";
+            showUsername();
+        }
+
+        showUsername();
+    </script>
+</body>
+</html>

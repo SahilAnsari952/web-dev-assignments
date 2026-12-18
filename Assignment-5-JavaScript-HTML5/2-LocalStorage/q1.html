@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1. Save Student Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Q1. Save Student Name</h1>
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter student name">
+        <button onclick="saveName()">Save</button>
+        <p class="msg" id="message"></p>
+        <a class="back" href="index.html">&larr; Back to all questions</a>
+    </div>
+
+    <script>
+        function saveName() {
+            const input = document.getElementById("studentName");
+            const message = document.getElementById("message");
+            const name = input.value.trim();
+
+            if (name === "") {
+                message.textContent = "Please enter a student name.";
+                message.className = "msg error";
+                return;
+            }
+
+            localStorage.setItem("studentName", name);
+            message.textContent = `Student name "${name}" saved successfully!`;
+            message.className = "msg success";
+            input.value = "";
+        }
+    </script>
+</body>
+</html>

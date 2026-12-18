@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(to bottom, #ff5a6e, #4a90b8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 600px;
+  height: 300px;
+}
+
+.stage img {
+  position: absolute;
+  top: 0;
+  height: 280px;
+}
+
+/* Tom starts on the left, Jerry on the right.
+   They swap places, wait, then swap back (with a motion blur while moving). */
+.tom {
+  left: 0;
+  animation: tomMove 4s ease-in-out infinite;
+}
+
+.jerry {
+  left: 340px;
+  animation: jerryMove 4s ease-in-out infinite;
+}
+
+@keyframes tomMove {
+  0%, 25%   { left: 0;     filter: blur(0); }
+  37%       {              filter: blur(4px); }
+  50%, 75%  { left: 340px; filter: blur(0); }
+  87%       {              filter: blur(4px); }
+  100%      { left: 0;     filter: blur(0); }
+}
+
+@keyframes jerryMove {
+  0%, 25%   { left: 340px; filter: blur(0); }
+  37%       {              filter: blur(4px); }
+  50%, 75%  { left: 0;     filter: blur(0); }
+  87%       {              filter: blur(4px); }
+  100%      { left: 340px; filter: blur(0); }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2. Retrieve Student Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Q2. Retrieve Student Name</h1>
+        <p>Click Display to show the name saved in Q1.</p>
+        <button onclick="displayName()">Display</button>
+        <h2 id="output"></h2>
+        <a class="back" href="index.html">&larr; Back to all questions</a>
+    </div>
+
+    <script>
+        function displayName() {
+            const name = localStorage.getItem("studentName");
+            const output = document.getElementById("output");
+
+            if (name) {
+                output.textContent = "Student Name: " + name;
+            } else {
+                output.textContent = "No student name found. Please save one in Q1.";
+            }
+        }
+    </script>
+</body>
+</html>
